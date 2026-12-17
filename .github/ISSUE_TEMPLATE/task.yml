@@ -1,0 +1,33 @@
+name: AI 업무 지시
+description: ChatGPT(PM)가 Claude 등에게 작업을 지시하는 양식
+title: "[TASK] "
+labels: ["task"]
+body:
+  - type: dropdown
+    id: assignee
+    attributes:
+      label: 담당 AI
+      options: [Claude, Pickle, Muse, ChatGPT]
+    validations: {required: true}
+  - type: textarea
+    id: goal
+    attributes:
+      label: 목표
+    validations: {required: true}
+  - type: textarea
+    id: scope
+    attributes:
+      label: 작업 범위 / 수정 대상 파일
+    validations: {required: true}
+  - type: textarea
+    id: done
+    attributes:
+      label: 완료 조건 (검수 기준)
+    validations: {required: true}
+  - type: textarea
+    id: refs
+    attributes:
+      label: 참고 자료 (Drive/Sheets 링크 등)
+  - type: markdown
+    attributes:
+      value: "Claude 담당 작업이면 아래 첫 코멘트에 `@claude` 와 함께 '위 이슈를 수행하고 PR을 만들어 줘' 라고 남겨 주세요."

@@ -1,0 +1,1049 @@
+{
+  "generated_at": "2026-12-17",
+  "generated_by": "피클 (ALLSII-World 자료 조사)",
+  "title": "AI 채팅 플랫폼 10곳 공식 정보 조사",
+  "method": "2026-12-17 각 공식 사이트를 라이브 HTTP GET으로 확인(HTTP 200), HTML head/meta/hreflang/manifest/footer 및 공식 약관·고객센터·공지 페이지를 근거로 정리. 제3자 출처는 official=false로 표시.",
+  "summary": {
+    "total": 10,
+    "logos_collected": 22,
+    "logos_unavailable": 0,
+    "all_sites_live": true
+  },
+  "platforms": [
+    {
+      "id": "caveduck",
+      "name_ko": "케이브덕",
+      "name_en": "Caveduck",
+      "official_url": "https://caveduck.io/ko",
+      "aliases": [
+        "https://caveduck.io"
+      ],
+      "http_status": 200,
+      "page_title": "케이브덕 - 살아있는 AI 캐릭터 채팅",
+      "operator": "주식회사 워프스페이스 (Warpspace Corp.) / 해외 법인 Warp Space Global Inc.",
+      "operator_evidence": [
+        "https://caveduck.io/llms-full.txt (Operator: 주식회사 워프스페이스)",
+        "https://caveduck.io/ko 푸터: Warp Space Global Inc., 1111B S Governors Ave STE 28283, Dover, DE 19904, contact@caveduck.io"
+      ],
+      "concept": "AI 캐릭터 채팅 플랫폼. 캐릭터를 직접 만들고 Claude·GPT·Gemini·DeepSeek 등 여러 모델로 대화. 로어북, 세계관 시나리오, 표정, TTS, 채팅 내 이미지 생성, 호감도, 에피소드 스토리, 크리에이터 마켓·월간 콘테스트 제공.",
+      "features": [
+        "멀티 LLM(Claude, GPT, Gemini, DeepSeek)",
+        "캐릭터 제작(로어북·세계관·표정·예시 대화)",
+        "TTS·채팅 내 이미지 생성",
+        "호감도·에피소드 스토리",
+        "크리에이터 마켓·월간 콘테스트",
+        "연령 인증 기반 콘텐츠 게이팅"
+      ],
+      "platforms": {
+        "web": true,
+        "ios": true,
+        "android": true,
+        "apps": [
+          "iOS: https://apps.apple.com/app/id6651829734",
+          "Android: https://play.google.com/store/apps/details?id=com.warpspace.caveduckaos"
+        ]
+      },
+      "languages": [
+        "ko",
+        "en",
+        "ja",
+        "zh-Hans",
+        "zh-Hant",
+        "fr",
+        "es",
+        "pt",
+        "de",
+        "ar",
+        "ru"
+      ],
+      "languages_note": "공식 hreflang 11개 로케일 + x-default. 공식 llms-full.txt는 \"10 languages\"와 \"11 locales\"를 함께 표기(문서 내 표현 차이).",
+      "pricing": {
+        "model": "무료 + 재화 + 구독(선택)",
+        "currency": "윙(Wings, 유료) / 깃털(Feathers, 무료) / 우표(구독 지급)",
+        "summary": "유료 재화 윙과 무료 재화 깃털, 선택형 프리미엄 구독(케이브덕 PLUS). 공식 문서에는 \"points-based currency (wings/feathers) or an optional premium subscription\"으로 기재. 세부 가격표는 공식 상점(로그인 후)에서 확인.",
+        "public_price_points": [
+          {
+            "item": "케이브덕 PLUS",
+            "price": "웹 30일 ₩25,000 / US$19.99 (제3자 집계, 공식 상품 화면 기준)",
+            "source": "https://chattier.kr/s/caveduck (2026-12-13 확인)",
+            "official": false
+          }
+        ],
+        "source_urls": [
+          "https://caveduck.io/llms-full.txt"
+        ]
+      },
+      "notes": "푸터에 사업자 정보·정책 링크(개인정보 처리방침, 서비스 이용약관, 환불 정책, 청소년 보호 정책) 공개. 공식 사이트가 llms.txt/llms-full.txt로 서비스·운영사·언어 정보를 공개.",
+      "sources": [
+        "https://caveduck.io/ko",
+        "https://caveduck.io/llms-full.txt",
+        "https://caveduck.io/manifest.json"
+      ],
+      "logo": {
+        "status": "ok",
+        "primary": {
+          "file": "assets/logos/caveduck.png",
+          "source_url": "https://caveduck.io/_next/static/media/android-chrome-512x512.02n6owiuuexxl.png",
+          "kind": "icon",
+          "format": "png",
+          "width": 512,
+          "height": 512,
+          "bytes": 10842,
+          "sha256_16": "3d81ab377bfbb5ba",
+          "valid": true
+        },
+        "additional": [
+          {
+            "file": "assets/logos/caveduck-wordmark.svg",
+            "source_url": "https://caveduck.io/_next/static/media/caveduck-logo-light.35r5sc0fauqxt.svg",
+            "kind": "wordmark",
+            "format": "svg",
+            "bytes": 6907,
+            "sha256_16": "354fb0a46927a993",
+            "viewBox": "0 0 408 55",
+            "width": 408,
+            "height": 55,
+            "valid": true
+          },
+          {
+            "file": "assets/logos/caveduck-favicon.ico",
+            "source_url": "https://caveduck.io/_next/static/media/favicon.1y1uiz6yi38jx.ico",
+            "kind": "favicon",
+            "format": "ico",
+            "width": 48,
+            "height": 48,
+            "bytes": 15406,
+            "sha256_16": "126cce6158d8c45e",
+            "valid": true
+          }
+        ],
+        "note": "공식 사이트 HTML의 link rel=icon / manifest icons / 공식 로고 img에서 직접 내려받음. 모두 공식 도메인에서 HTTP 200으로 수신, 이미지 파일 검증 완료."
+      },
+      "checked_at": "2026-12-17 (KST)",
+      "website_live": {
+        "url": "https://caveduck.io/ko",
+        "http_status": 200,
+        "checked_at": "2026-12-17 (KST)"
+      }
+    },
+    {
+      "id": "crack",
+      "name_ko": "크랙",
+      "name_en": "Crack",
+      "official_url": "https://crack.wrtn.ai/",
+      "aliases": [],
+      "http_status": 200,
+      "page_title": "크랙",
+      "operator": "주식회사 뤼튼테크놀로지스 (Wrtn Technologies, Inc.)",
+      "operator_evidence": [
+        "https://wrtn.io/service-crack/ (© 2026 Wrtn Technologies)",
+        "https://help.crack.wrtn.ai/ (© 2026. Wrtn Technologies, Inc.)",
+        "https://login.wrtn.ai/wrtn/policy/service (약관: 뤼튼 및 크랙 서비스)"
+      ],
+      "concept": "AI 캐릭터·스토리 채팅 플랫폼. 사용자의 한마디로 전개되는 선택형 인터랙티브 스토리, 무한한 장르(연애·무협·RPG·판타지), 최대 5명이 함께하는 파티챗, 캐릭터·스토리·이미지 제작 기능.",
+      "features": [
+        "선택형 인터랙티브 스토리",
+        "파티챗(최대 5명 멀티플레이)",
+        "캐릭터·스토리·이미지 제작",
+        "대화 모드 선택",
+        "크리에이터 커뮤니티"
+      ],
+      "platforms": {
+        "web": true,
+        "ios": true,
+        "android": true,
+        "apps": [
+          "뤼튼 크랙 단독 웹/앱 서비스(2025-04-03 정식 출시, 뤼튼 보도자료 기준)"
+        ]
+      },
+      "languages": [
+        "ko"
+      ],
+      "languages_note": "공식 사이트는 hreflang 없음, html lang=\"ko-KR\". 뤼튼은 일본 서비스와 북미 확장을 발표(보도 기준)했고 일본어·영어 이용이 안내되어 있음 — 공식 사이트 hreflang으로는 확인되지 않음.",
+      "pricing": {
+        "model": "무료 기본 모드 + 유료 재화(크래커)",
+        "currency": "크래커(Cracker)",
+        "summary": "크래커는 크랙 내에서 사용하는 재화. 직접 구매하거나 출석 체크·도전과제 달성으로 획득하며, 선택한 대화 모드에 따라 차감량이 다름. 일반 모드는 무료로 이용 가능(뤼튼 출시 보도자료: \"무료로도 더 재미있게 즐길 수 있는 더 똑똑해진 일반 모드\").",
+        "source_urls": [
+          "https://help.crack.wrtn.ai/",
+          "https://wrtn.io/service-crack/"
+        ]
+      },
+      "notes": "도메인/푸터가 JS 렌더링이라 정적 HTML에서 사업자 정보가 거의 보이지 않음. 운영사는 뤼튼 공식 페이지·고객센터·약관으로 확인.",
+      "sources": [
+        "https://crack.wrtn.ai/",
+        "https://crack.wrtn.ai/favicon/site.webmanifest",
+        "https://help.crack.wrtn.ai/",
+        "https://wrtn.io/service-crack/"
+      ],
+      "logo": {
+        "status": "ok",
+        "primary": {
+          "file": "assets/logos/crack.svg",
+          "source_url": "https://crack.wrtn.ai/favicon/favicon.svg",
+          "kind": "icon",
+          "format": "svg",
+          "bytes": 288,
+          "sha256_16": "4ee8a5398a3dca37",
+          "viewBox": "0 0 96 96",
+          "width": 96,
+          "height": 96,
+          "valid": true
+        },
+        "additional": [
+          {
+            "file": "assets/logos/crack-512.png",
+            "source_url": "https://crack.wrtn.ai/favicon/web-app-manifest-512x512.png",
+            "kind": "icon",
+            "format": "png",
+            "width": 512,
+            "height": 512,
+            "bytes": 9300,
+            "sha256_16": "4507d4b2ac4c2f67",
+            "valid": true
+          },
+          {
+            "file": "assets/logos/crack-favicon.ico",
+            "source_url": "https://crack.wrtn.ai/favicon/favicon.ico",
+            "kind": "favicon",
+            "format": "ico",
+            "width": 48,
+            "height": 48,
+            "bytes": 1210,
+            "sha256_16": "37afbd709ea02889",
+            "valid": true
+          }
+        ],
+        "note": "공식 사이트 HTML의 link rel=icon / manifest icons / 공식 로고 img에서 직접 내려받음. 모두 공식 도메인에서 HTTP 200으로 수신, 이미지 파일 검증 완료."
+      },
+      "checked_at": "2026-12-17 (KST)",
+      "website_live": {
+        "url": "https://crack.wrtn.ai/",
+        "http_status": 200,
+        "checked_at": "2026-12-17 (KST)"
+      }
+    },
+    {
+      "id": "teapot",
+      "name_ko": "티팟",
+      "name_en": "Teapot",
+      "official_url": "https://teapotchat.com/",
+      "aliases": [],
+      "http_status": 200,
+      "page_title": "티팟",
+      "operator": "주식회사 페어리테일 (Fairytale Co., Ltd.) — 대표 최희량",
+      "operator_evidence": [
+        "https://teapotchat.com/ 푸터: 주식회사 페어리테일 / 대표: 최희량, 경기도 광주시 중앙로 95-3, 6층 602-4호(역동, 서울클리닉 센터), 사업자등록번호 476-86-03625, 통신판매업신고 제2025-경기광주-2208호, support@fairytale.ai.kr"
+      ],
+      "concept": "AI 캐릭터 채팅 서비스. 판타지·로맨스·일상 등 캐릭터와 대화하며, 시리즈 기능(같은 채팅창·기억·페르소나를 유지한 채 시리즈 내 다른 캐릭터로 이동)과 캐릭터 제작, SafeNet 등급 기반 콘텐츠 정책을 제공.",
+      "features": [
+        "시리즈(채팅방 유지 캐릭터 이동)",
+        "캐릭터 제작·공개/비공개",
+        "정량제·종량제 과금",
+        "장기기억",
+        "SafeNet 0~4 등급 캐릭터 정책"
+      ],
+      "platforms": {
+        "web": true,
+        "ios": true,
+        "android": true,
+        "apps": [
+          "iOS: App Store \"티팟 - 내가 만들어가는 무한한 세상\" (id6812664196)",
+          "Android 앱 (2026-11-12 앱 정식출시 공지, v1.0.4)"
+        ]
+      },
+      "languages": [
+        "ko"
+      ],
+      "languages_note": "공식 사이트 hreflang 없음, html lang=\"ko\". App Store 표기: 한국어 + 6개 언어.",
+      "pricing": {
+        "model": "무료(출석·퀘스트 리프) + 유료 재화(리프), 구독 없음",
+        "currency": "리프(Leaf)",
+        "summary": "리프를 충전해 작품·모델별 정량제 또는 토큰 기반 종량제로 사용. 웹 충전 1,000리프 ₩1,000(1리프≈1원)부터, 앱 스토어 인앱 구매 1,000리프 ₩1,400. 첫 본인인증·퀘스트로 무료 리프 지급.",
+        "public_price_points": [
+          {
+            "item": "리프 충전(웹)",
+            "price": "1,000리프 ₩1,000 ~",
+            "source": "https://chattier.kr/s/teapot (2026-11-03 확인)",
+            "official": false
+          },
+          {
+            "item": "리프 충전(앱)",
+            "price": "1,000리프 ₩1,400",
+            "source": "App Store 인앱 구매 목록",
+            "official": true
+          }
+        ],
+        "source_urls": [
+          "https://teapotchat.com/",
+          "https://teapotchat.com/manifest.webmanifest"
+        ]
+      },
+      "notes": "푸터에 사업자 정보·고객센터·이용약관·개인정보처리방침·청소년 보호정책·캐릭터 생성 정책 링크 공개.",
+      "sources": [
+        "https://teapotchat.com/",
+        "https://teapotchat.com/manifest.webmanifest",
+        "https://teapotchat.com/policy/character-creation"
+      ],
+      "logo": {
+        "status": "ok",
+        "primary": {
+          "file": "assets/logos/teapot.svg",
+          "source_url": "https://teapotchat.com/icon.svg",
+          "kind": "icon",
+          "format": "svg",
+          "bytes": 642,
+          "sha256_16": "f0f536f2cea20466",
+          "viewBox": "0 0 345 292",
+          "width": 345,
+          "height": 292,
+          "valid": true
+        },
+        "additional": [
+          {
+            "file": "assets/logos/teapot-512.png",
+            "source_url": "https://teapotchat.com/icons/icon-512x512.png",
+            "kind": "icon",
+            "format": "png",
+            "width": 512,
+            "height": 512,
+            "bytes": 5382,
+            "sha256_16": "997bca501f19e282",
+            "valid": true
+          }
+        ],
+        "note": "공식 사이트 HTML의 link rel=icon / manifest icons / 공식 로고 img에서 직접 내려받음. 모두 공식 도메인에서 HTTP 200으로 수신, 이미지 파일 검증 완료."
+      },
+      "checked_at": "2026-12-17 (KST)",
+      "website_live": {
+        "url": "https://teapotchat.com/",
+        "http_status": 200,
+        "checked_at": "2026-12-17 (KST)"
+      }
+    },
+    {
+      "id": "repin",
+      "name_ko": "리핀",
+      "name_en": "RE:PIN (Repin)",
+      "official_url": "https://repin.chat/",
+      "aliases": [
+        "https://repin.chat/en"
+      ],
+      "http_status": 200,
+      "page_title": "리핀 - AI 캐릭터 채팅",
+      "operator": "Zelopus (대표 안선희 / SEONHEE AN)",
+      "operator_evidence": [
+        "https://repin.chat/ JSON-LD Organization name \"리핀\", alternateName \"Repin\"",
+        "App Store 판매자 SEONHEE AN, © 2026 Zelopus (id6777156399)",
+        "공식 사이트의 \"사업자 정보\"는 JS로 채워지는 영역이라 정적 HTML에서는 값이 확인되지 않음"
+      ],
+      "concept": "AI 캐릭터 채팅 서비스. 단일 캐릭터 1:1 대화와 다중 캐릭터 스토리, 등장인물·관계·사건을 자동 정리하는 기억 시스템, 캐릭터 마법사, AI 이미지·상황별 이미지, 메신저·SNS·편지 장면 카드.",
+      "features": [
+        "1:1 캐릭터 대화·다중 캐릭터 스토리",
+        "기억 시스템(자동 정리·긴 대화 요약)",
+        "캐릭터 마법사·AI 이미지 생성",
+        "상황별 이미지",
+        "메신저·SNS·편지 카드",
+        "BGM·모델 선택"
+      ],
+      "platforms": {
+        "web": true,
+        "ios": true,
+        "android": true,
+        "apps": [
+          "iOS: App Store \"리핀 - 상상하는 무엇이든, AI 채팅\" (id6777156399)",
+          "Android: Google Play (개발자 안선희)"
+        ]
+      },
+      "languages": [
+        "ko",
+        "en",
+        "ja"
+      ],
+      "languages_note": "공식 사이트 /en 경로 200 응답(공식 다국어 경로), App Store 표기 한국어 + 2개 언어(EN, JA). hreflang 태그는 없음.",
+      "pricing": {
+        "model": "무료 재화(미션·광고 등) + 충전 재화(카본)",
+        "currency": "카본(Carbon)",
+        "summary": "카본을 미션·광고·친구 초대·리뷰 등으로 무료 획득하거나 충전해 사용. 첫 충전 보너스 안내. 캐릭터 자동 채우기 50카본, 이미지 자동 생성 30카본 등 제작 도구별 카본 소모(제3자 정리 기준).",
+        "public_price_points": [],
+        "source_urls": [
+          "https://repin.chat/"
+        ]
+      },
+      "notes": "사이트가 로그인 전에는 제품 소개/가입 화면 위주이며 가격표는 로그인 후 확인. 정식 약관·개인정보 처리방침은 /terms, /privacy (JS 렌더링).",
+      "sources": [
+        "https://repin.chat/",
+        "https://repin.chat/terms.html",
+        "https://repin.chat/privacy.html",
+        "https://repin.chat/assets/manifest-vvDU_SXQ.json"
+      ],
+      "logo": {
+        "status": "ok",
+        "primary": {
+          "file": "assets/logos/repin.png",
+          "source_url": "https://repin.chat/favicon-512.png",
+          "kind": "icon",
+          "format": "png",
+          "width": 512,
+          "height": 512,
+          "bytes": 6693,
+          "sha256_16": "e3bba2878f493d07",
+          "valid": true
+        },
+        "additional": [
+          {
+            "file": "assets/logos/repin-192.png",
+            "source_url": "https://repin.chat/assets/favicon-192-CirkMmZC.png",
+            "kind": "icon",
+            "format": "png",
+            "width": 192,
+            "height": 192,
+            "bytes": 1773,
+            "sha256_16": "b1d11573b53596b1",
+            "valid": true
+          }
+        ],
+        "note": "공식 사이트 HTML의 link rel=icon / manifest icons / 공식 로고 img에서 직접 내려받음. 모두 공식 도메인에서 HTTP 200으로 수신, 이미지 파일 검증 완료."
+      },
+      "checked_at": "2026-12-17 (KST)",
+      "website_live": {
+        "url": "https://repin.chat/",
+        "http_status": 200,
+        "checked_at": "2026-12-17 (KST)"
+      }
+    },
+    {
+      "id": "whif",
+      "name_ko": "위프",
+      "name_en": "WHIF",
+      "official_url": "https://www.whif.io/",
+      "aliases": [
+        "https://whif.io"
+      ],
+      "http_status": 200,
+      "page_title": "WHIF",
+      "operator": "주식회사 벙커키즈 (Bunker kids Co., Ltd.) — 대표이사 정승완",
+      "operator_evidence": [
+        "https://bunkerkids.net/ 푸터: 주식회사 벙커키즈, 대표이사 정승완, 부산광역시 금정구 부산대학로50번길 68, 사업자등록번호 281-87-02078",
+        "App Store/Google Play 개발자 Bunker kids Co., Ltd."
+      ],
+      "concept": "BL·로맨스 특화 AI 캐릭터 채팅. 웹소설 같은 묘사, 6가지 감정(애정·집착·신뢰·호감·혐오·두려움) 관계 시스템, 일상 DM, 커플룸, 웹툰·웹소설 공식 라이선스 캐릭터, 캐릭터 제작과 크리에이터 수익 정산.",
+      "features": [
+        "BL·로맨스 특화 캐릭터",
+        "6가지 감정 관계 시스템",
+        "일상 DM·커플룸",
+        "공식 IP 라이선스 캐릭터",
+        "캐릭터 제작·수익 정산",
+        "선택형 서사"
+      ],
+      "platforms": {
+        "web": true,
+        "ios": true,
+        "android": true,
+        "apps": [
+          "iOS: App Store id6753713932",
+          "Android: Google Play io.whif (100만+ 다운로드)"
+        ]
+      },
+      "languages": [
+        "ko",
+        "ja",
+        "zh-Hant",
+        "zh-HK",
+        "th",
+        "pt-BR",
+        "id",
+        "en",
+        "es",
+        "ru",
+        "ms",
+        "vi",
+        "ar",
+        "he"
+      ],
+      "languages_note": "공식 hreflang 14개 로케일(ko, ja, zh-Hant, zh-HK, th, pt-BR, id, en, es, ru, ms, vi, ar, he) + x-default. 사이트 기본 html lang=\"ko\".",
+      "pricing": {
+        "model": "무료 포인트 + 인앱 구매",
+        "currency": "위프(WHIF) 포인트",
+        "summary": "신규 가입 1,000위프, 친구 초대 3,000위프, 매일 출석 200위프를 지급하고 인앱 구매로 충전(Google Play \"인앱 구매\", App Store 인앱 구매).",
+        "public_price_points": [
+          {
+            "item": "신규 가입",
+            "price": "1,000위프",
+            "source": "App Store/Google Play 공식 설명",
+            "official": true
+          },
+          {
+            "item": "매일 출석",
+            "price": "200위프",
+            "source": "App Store/Google Play 공식 설명",
+            "official": true
+          }
+        ],
+        "source_urls": [
+          "https://apps.apple.com/kr/app/id6753713932",
+          "https://play.google.com/store/apps/details?id=io.whif"
+        ]
+      },
+      "notes": "www.whif.io는 SPA(클라이언트 렌더링)라 사이트 HTML 자체에는 텍스트가 적음. 운영사 정보는 공식 기업 사이트 bunkerkids.net 및 스토어 개발자 정보로 확인.",
+      "sources": [
+        "https://www.whif.io/",
+        "https://bunkerkids.net/",
+        "https://apps.apple.com/kr/app/id6753713932",
+        "https://play.google.com/store/apps/details?id=io.whif"
+      ],
+      "logo": {
+        "status": "ok",
+        "primary": {
+          "file": "assets/logos/whif.png",
+          "source_url": "https://www.whif.io/android-icon-192x192.png",
+          "kind": "icon",
+          "format": "png",
+          "width": 192,
+          "height": 192,
+          "bytes": 31256,
+          "sha256_16": "8b059159b208e589",
+          "valid": true
+        },
+        "additional": [
+          {
+            "file": "assets/logos/whif-favicon.ico",
+            "source_url": "https://www.whif.io/favicon.ico",
+            "kind": "favicon",
+            "format": "ico",
+            "width": 48,
+            "height": 48,
+            "bytes": 14510,
+            "sha256_16": "963d67a4a68b1e72",
+            "valid": true
+          }
+        ],
+        "note": "공식 사이트 HTML의 link rel=icon / manifest icons / 공식 로고 img에서 직접 내려받음. 모두 공식 도메인에서 HTTP 200으로 수신, 이미지 파일 검증 완료."
+      },
+      "checked_at": "2026-12-17 (KST)",
+      "website_live": {
+        "url": "https://www.whif.io/",
+        "http_status": 200,
+        "checked_at": "2026-12-17 (KST)"
+      }
+    },
+    {
+      "id": "babechat",
+      "name_ko": "베이비챗",
+      "name_en": "BabeChat",
+      "official_url": "https://www.babechat.ai/",
+      "aliases": [
+        "https://babechat.us/ (EN)",
+        "https://www.babechat.jp/ (JA)"
+      ],
+      "http_status": 200,
+      "page_title": "베이비챗(BabeChat) - 한계 없는 AI 채팅",
+      "operator": "주식회사 일레븐 (Eleven, Co., Ltd.) — 대표자 이관형",
+      "operator_evidence": [
+        "https://www.babechat.ai/ 푸터: 주식회사 일레븐, 경기도 용인시 수지구 광교중앙로 338, A동 828호, 대표자 이관형, 사업자등록번호 291-88-02960, 통신판매업신고 2024-용인기흥-8022, 070-8064-2623",
+        "App Store 제공자 (주)일레븐, © 2026 BabeChat Inc."
+      ],
+      "concept": "AI 캐릭터 채팅 플랫폼 \"한계 없는 AI 채팅\". 프로챗 모드(고성능 AI 모델), 프롬프트·페르소나·유저노트·로어북 기반 캐릭터 제작, 세이프티 필터(성인 인증 후 해제), 크리에이터 활동·베리 수익, 크로스오버 이벤트.",
+      "features": [
+        "프로챗 모드(고성능 모델)",
+        "페르소나·유저노트·로어북",
+        "세이프티 필터·성인 인증",
+        "크리에이터 수익(베리)",
+        "캐릭터 제작·공유",
+        "한국어·영어·일본어 서비스 도메인"
+      ],
+      "platforms": {
+        "web": true,
+        "ios": true,
+        "android": true,
+        "apps": [
+          "iOS: App Store \"베이비챗(Babechat)\" (id6740225767)",
+          "Android: APP 베타 배포(공식 FAQ 안내)"
+        ]
+      },
+      "languages": [
+        "ko",
+        "en",
+        "ja"
+      ],
+      "languages_note": "도메인별 로케일: www.babechat.ai(ko), babechat.us(en), www.babechat.jp(ja) — 모두 200 응답. App Store 표기 한국어 + 3개 언어.",
+      "pricing": {
+        "model": "무료 재화 + 충전 재화 + 구독(메모리 플러스)",
+        "currency": "프로챗(ProChat) / 크리에이터 보상 베리(Berry)",
+        "summary": "프로챗 모드 이용에는 프로챗이 필요하며 구매·출석 보상·친구 초대·제작자 보상으로 획득. 자동충전 상품: 4,900원(5,000프로챗), 9,500원(10,000), 27,500원(30,000), 44,900원(50,000), 89,000원(100,000). 메모리 플러스 단건 22,000원 / 30일 정기결제 19,800원. 출석체크 플러스(7일) 2,900원 프로모션.",
+        "public_price_points": [
+          {
+            "item": "프로챗 자동충전",
+            "price": "4,900원=5,000프로챗 ~ 89,000원=100,000프로챗",
+            "source": "https://docs.channel.io/babechat/ko/articles/자동-결제-통합-이용-가이드-f109747a",
+            "official": true
+          },
+          {
+            "item": "메모리 플러스",
+            "price": "단건 22,000원 / 30일 정기 19,800원",
+            "source": "공식 채널 가이드",
+            "official": true
+          }
+        ],
+        "source_urls": [
+          "https://www.babechat.ai/",
+          "https://docs.channel.io/babechat/ko/articles/자주-묻는-질문FAQ-9c53a91c"
+        ]
+      },
+      "notes": "푸터에 사업자 정보와 서비스 공지·개인정보처리방침·이용약관·청소년 보호 정책·캐릭터 제작 정책·커뮤니티 가이드라인 공개.",
+      "sources": [
+        "https://www.babechat.ai/",
+        "https://babechat.us/",
+        "https://www.babechat.jp/",
+        "https://www.babechat.ai/manifest.webmanifest"
+      ],
+      "logo": {
+        "status": "ok",
+        "primary": {
+          "file": "assets/logos/babechat.png",
+          "source_url": "https://www.babechat.ai/android-chrome-512x512.png",
+          "kind": "icon",
+          "format": "png",
+          "width": 512,
+          "height": 512,
+          "bytes": 23565,
+          "sha256_16": "a7205bddb19e50bc",
+          "valid": true
+        },
+        "additional": [
+          {
+            "file": "assets/logos/babechat-favicon-32.png",
+            "source_url": "https://www.babechat.ai/favicon-32x32.png",
+            "kind": "favicon",
+            "format": "png",
+            "width": 32,
+            "height": 32,
+            "bytes": 990,
+            "sha256_16": "c26ae85ed4afec98",
+            "valid": true
+          }
+        ],
+        "note": "공식 사이트 HTML의 link rel=icon / manifest icons / 공식 로고 img에서 직접 내려받음. 모두 공식 도메인에서 HTTP 200으로 수신, 이미지 파일 검증 완료."
+      },
+      "checked_at": "2026-12-17 (KST)",
+      "website_live": {
+        "url": "https://www.babechat.ai/",
+        "http_status": 200,
+        "checked_at": "2026-12-17 (KST)"
+      }
+    },
+    {
+      "id": "unichat",
+      "name_ko": "유니챗",
+      "name_en": "UniChat",
+      "official_url": "https://www.univers.chat/",
+      "aliases": [],
+      "http_status": 200,
+      "page_title": "유니챗 - AI 캐릭터 채팅 | AI 캐릭터챗 & 롤플레이",
+      "operator": "UniChat (공식 소개 페이지 CEO & Founder 김성호)",
+      "operator_evidence": [
+        "https://www.univers.chat/company: 김성호 CEO & Founder, 솔로프리너로서 2개 프로젝트 운영, contact@univers.chat, © 2026 UniChat",
+        "법인명·사업자등록번호는 공개 페이지에서 확인되지 않음"
+      ],
+      "concept": "AI 캐릭터 채팅 + AI 세계관 빌더(위키). 멀티에이전트 파이프라인(Librarian → State Analyzer → Actor), 벡터 임베딩 장기기억(NEXUS), 도구 호출 기반 세계관 위키, 크레딧 기반 수익 모델.",
+      "features": [
+        "AI 캐릭터 롤플레이",
+        "AI 세계관 위키(세계관 빌더)",
+        "멀티에이전트 파이프라인",
+        "장기기억(NEXUS)·벡터 검색",
+        "Google Cloud Vertex AI 기반",
+        "스텔라 크레딧"
+      ],
+      "platforms": {
+        "web": true,
+        "ios": true,
+        "android": false,
+        "apps": [
+          "iOS: App Store id6829391912 (2026-11-12 출시 공지)",
+          "Android 앱은 준비 중(공식 공지)"
+        ]
+      },
+      "languages": [
+        "ko"
+      ],
+      "languages_note": "공식 사이트 html lang=\"ko\", hreflang 없음. 한국어 사용자를 위해 만든 서비스라고 공식 FAQ에 명시.",
+      "pricing": {
+        "model": "무료 크레딧 + 유료 크레딧 구매(모델별 고정가)",
+        "currency": "스텔라(Stella)",
+        "summary": "가입 시 무료 크레딧 지급, 모델별 차등 소비, 추가 크레딧 유료 구매. 유료 크레딧 유효기간 구매일부터 1년. 고정가(정량제) 예: Gemini 2.5 Flash 20스텔라, Gemini 3 Flash 40, Gemini 2.5 Pro 75, Gemini 3 Pro 120 (2026-02 공지), 2026-12 아르곤·카본 140스텔라/턴.",
+        "public_price_points": [
+          {
+            "item": "Gemini 2.5 Flash",
+            "price": "20스텔라/턴",
+            "source": "https://www.univers.chat/posts/bd406089-209e-40ea-9857-e2d2e545eb12",
+            "official": true
+          },
+          {
+            "item": "카본·아르곤",
+            "price": "140스텔라/턴 (정가 240/220)",
+            "source": "https://www.univers.chat/posts/7cd19d7c-44f0-40c9-96d0-31da903894c0",
+            "official": true
+          }
+        ],
+        "source_urls": [
+          "https://www.univers.chat/company",
+          "https://www.univers.chat/posts/e7a03a66-f712-4bf5-abad-717e1d63cf74"
+        ]
+      },
+      "notes": "공식 /credits는 로그인으로 리다이렉트되어 비로그인 상태의 가격표 확인 불가. 약관은 /posts 게시물(이용약관 문서)로 공개.",
+      "sources": [
+        "https://www.univers.chat/",
+        "https://www.univers.chat/company",
+        "https://www.univers.chat/manifest.webmanifest"
+      ],
+      "logo": {
+        "status": "ok",
+        "primary": {
+          "file": "assets/logos/unichat.png",
+          "source_url": "https://www.univers.chat/icons/icon-512.png?v=20261105",
+          "kind": "icon",
+          "format": "png",
+          "width": 512,
+          "height": 512,
+          "bytes": 24543,
+          "sha256_16": "97edef0264d38464",
+          "valid": true
+        },
+        "additional": [],
+        "note": "공식 사이트 HTML의 link rel=icon / manifest icons / 공식 로고 img에서 직접 내려받음. 모두 공식 도메인에서 HTTP 200으로 수신, 이미지 파일 검증 완료."
+      },
+      "checked_at": "2026-12-17 (KST)",
+      "website_live": {
+        "url": "https://www.univers.chat/",
+        "http_status": 200,
+        "checked_at": "2026-12-17 (KST)"
+      }
+    },
+    {
+      "id": "melting",
+      "name_ko": "멜팅",
+      "name_en": "Melting",
+      "official_url": "https://melting.chat/ko",
+      "aliases": [
+        "https://melting.chat"
+      ],
+      "http_status": 200,
+      "page_title": "멜팅 - 나를 더 잘 기억하는 AI 캐릭터 채팅",
+      "operator": "(주)와트니 (Watnee Inc.) — 대표이사 송예슬",
+      "operator_evidence": [
+        "https://melting.chat/ko 푸터: (주)와트니 대표이사 송예슬, 사업자등록번호 709-87-03560, 통신판매업신고 2025-용인기흥-02034, 주소 경기도 용인시 수지구 수지로 98, 나동 3층 302호,303호,304호(상현동), support@melting.chat",
+        "https://melting.chat/ko/policies/terms (주식회사 와트니)"
+      ],
+      "concept": "여성향 로맨스·연애 시뮬레이션 AI 캐릭터 채팅 \"나를 더 잘 기억하는 AI 캐릭터 채팅\". 호감도 모드·스토리 모드, 자동 진행, 캐릭터 제작, 매주 앰배서더 크리에이터 신작, 라이징 캐릭터.",
+      "features": [
+        "여성향 로맨스·연애 시뮬레이션",
+        "호감도 모드·스토리 모드",
+        "자동 진행",
+        "캐릭터 제작",
+        "매주 신작·랭킹·라이징 캐릭터"
+      ],
+      "platforms": {
+        "web": true,
+        "ios": true,
+        "android": true,
+        "apps": [
+          "iOS: App Store id6745810835",
+          "Android: Google Play chat.melting.apppp (10만+ 다운로드)"
+        ]
+      },
+      "languages": [
+        "ko",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "pt-BR",
+        "th",
+        "vi",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "languages_note": "공식 hreflang 10개 로케일(ko, en, es, fr, ja, pt-BR, th, vi, zh-CN, zh-TW) + x-default.",
+      "pricing": {
+        "model": "무료 콘(출석·퀴즈·초대·로또) + 유료 재화(콘), 구독 없음",
+        "currency": "콘(cone)",
+        "summary": "대화 모드별 정량제(호감도 모드 7콘/턴, 스토리 모드 9콘/턴). 앱 충전 100콘 ₩1,800 ~ 10,000콘 ₩172,000 (앱 표시 보너스 포함 130~13,000콘). 출석(광고)·캐릭터 퀴즈·친구 초대·멜팅 로또로 무료 콘. 가입 후 10분 무제한. 콘 유효기간 1년. 구독 상품 없음(App Store).",
+        "public_price_points": [
+          {
+            "item": "100 콘 충전",
+            "price": "₩1,800",
+            "source": "App Store 인앱 구매 목록",
+            "official": true
+          },
+          {
+            "item": "10,000 콘 충전",
+            "price": "₩172,000",
+            "source": "App Store 인앱 구매 목록",
+            "official": true
+          }
+        ],
+        "source_urls": [
+          "https://melting.chat/ko/policies/terms",
+          "https://apps.apple.com/kr/app/id6745810835"
+        ]
+      },
+      "notes": "푸터에 사업자 정보·이용약관·개인정보 처리방침 공개. 약관에 재화 \"콘(cone)\" 정의.",
+      "sources": [
+        "https://melting.chat/ko",
+        "https://melting.chat/ko/policies/terms",
+        "https://melting.chat/favicon/manifest.json"
+      ],
+      "logo": {
+        "status": "ok",
+        "primary": {
+          "file": "assets/logos/melting.png",
+          "source_url": "https://melting.chat/favicon/android-icon-192x192.png",
+          "kind": "icon",
+          "format": "png",
+          "width": 192,
+          "height": 192,
+          "bytes": 6644,
+          "sha256_16": "91108cfab1007fce",
+          "valid": true
+        },
+        "additional": [
+          {
+            "file": "assets/logos/melting-wordmark.webp",
+            "source_url": "https://melting.chat/_app/immutable/assets/logo_title.Cwd52YSf.webp",
+            "kind": "wordmark",
+            "format": "webp",
+            "width": 640,
+            "height": 121,
+            "bytes": 6266,
+            "sha256_16": "49aaa6a179e47e76",
+            "valid": true
+          }
+        ],
+        "note": "공식 사이트 HTML의 link rel=icon / manifest icons / 공식 로고 img에서 직접 내려받음. 모두 공식 도메인에서 HTTP 200으로 수신, 이미지 파일 검증 완료."
+      },
+      "checked_at": "2026-12-17 (KST)",
+      "website_live": {
+        "url": "https://melting.chat/ko",
+        "http_status": 200,
+        "checked_at": "2026-12-17 (KST)"
+      }
+    },
+    {
+      "id": "chacha",
+      "name_ko": "차차",
+      "name_en": "Chacha (舊 Anirole)",
+      "official_url": "https://chacha-ai.io/ja",
+      "aliases": [
+        "https://chacha-ai.io (en-US 기본)"
+      ],
+      "http_status": 200,
+      "page_title": "AIチャット・AI画像生成&投稿サイト（無料） - チャチャ",
+      "operator": "Kinkaku株式会社 (Kinkaku, Inc.)",
+      "operator_evidence": [
+        "https://docs.chacha-ai.io/terms 利用規約: Kinkaku株式会社が提供する「チャチャ」",
+        "Google Play 개발자 Kinkaku, Inc / support@kinkaku.com / 도쿄도 시부야구 도겐자카 1-10-8"
+      ],
+      "concept": "AI 캐릭터 롤플레이 채팅 + 애니풍 AI 일러스트 생성·투고 커뮤니티. 캐릭터 제작 가이드: 표지, 프롬프트, 첫 장면, 등록. 나레이터, 멀티캐릭터, 스테이터스 지원. 기본 채팅 무료(광고).",
+      "features": [
+        "AI 캐릭터 롤플레이",
+        "애니풍 AI 일러스트 생성",
+        "나레이터·멀티캐릭터·스테이터스",
+        "캐릭터 제작·공유(공개/비공개)",
+        "투고 커뮤니티·랭킹·콘테스트"
+      ],
+      "platforms": {
+        "web": true,
+        "ios": true,
+        "android": true,
+        "apps": [
+          "iOS/Android: App Store·Google Play \"チャチャ\" (Google Play package ai.anirole.mobile)"
+        ]
+      },
+      "languages": [
+        "ja",
+        "en"
+      ],
+      "languages_note": "공식 hreflang: en-US(https://chacha-ai.io), ja-JP(https://chacha-ai.io/ja), x-default(en).",
+      "pricing": {
+        "model": "기본 무료(광고) + 다이아 재화 + 구독(Web Basic/Plus/Pro, 앱 チャチャパス)",
+        "currency": "ダイヤ(다이아)",
+        "summary": "기본 채팅은 무료(광고 표시). 유료: 다이아 소비(현재 최소 1다이아/생성), Web 정기구독 Basic/Plus/Pro, 앱 チャチャパス. 구독 지급 다이아는 60일, 웹 구매 다이아는 170일, 앱 구매 다이아는 무기한.",
+        "public_price_points": [
+          {
+            "item": "Web Basic / Plus / Pro",
+            "price": "월 $10(600다이아) / $15(1,000) / $30(2,000) (제3자 2026-10 확인)",
+            "source": "https://aima-app.com/blog/chacha-anirole-review/",
+            "official": false
+          },
+          {
+            "item": "チャチャパス(앱)",
+            "price": "월 ¥1,500 (App Store, 제3자 확인)",
+            "source": "aima-app.com",
+            "official": false
+          }
+        ],
+        "source_urls": [
+          "https://docs.chacha-ai.io/faq-credits",
+          "https://docs.chacha-ai.io/terms",
+          "https://chacha-ai.io/ja"
+        ]
+      },
+      "notes": "이전 이름 Anirole, 도메인 anirole.com은 chacha-ai.io로 연결. 공식 약관·가이드·FAQ는 docs.chacha-ai.io에 공개. 웹 요금 페이지는 로그인/지역에 따라 표시가 달라 비로그인 정적 확인 한계.",
+      "sources": [
+        "https://chacha-ai.io/ja",
+        "https://docs.chacha-ai.io/",
+        "https://docs.chacha-ai.io/terms",
+        "https://docs.chacha-ai.io/faq-credits"
+      ],
+      "logo": {
+        "status": "ok",
+        "primary": {
+          "file": "assets/logos/chacha.svg",
+          "source_url": "https://chacha-ai.io/icon.svg",
+          "kind": "icon",
+          "format": "svg",
+          "bytes": 683,
+          "sha256_16": "a4b36fb3b3570099",
+          "viewBox": "0 0 114 114",
+          "width": 114,
+          "height": 114,
+          "valid": true
+        },
+        "additional": [
+          {
+            "file": "assets/logos/chacha-512.png",
+            "source_url": "https://chacha-ai.io/android-chrome-512x512.png",
+            "kind": "icon",
+            "format": "png",
+            "width": 512,
+            "height": 512,
+            "bytes": 15999,
+            "sha256_16": "9429877c2969ffcc",
+            "valid": true
+          },
+          {
+            "file": "assets/logos/chacha.png",
+            "source_url": "https://chacha-ai.io/apple-icon.png?apple-icon.0c45n657jm8f4.png",
+            "kind": "icon",
+            "format": "png",
+            "width": 180,
+            "height": 180,
+            "bytes": 9003,
+            "sha256_16": "485a30808bf38ebb",
+            "valid": true
+          }
+        ],
+        "note": "공식 사이트 HTML의 link rel=icon / manifest icons / 공식 로고 img에서 직접 내려받음. 모두 공식 도메인에서 HTTP 200으로 수신, 이미지 파일 검증 완료."
+      },
+      "checked_at": "2026-12-17 (KST)",
+      "website_live": {
+        "url": "https://chacha-ai.io/ja",
+        "http_status": 200,
+        "checked_at": "2026-12-17 (KST)"
+      }
+    },
+    {
+      "id": "zeta",
+      "name_ko": "제타",
+      "name_en": "zeta",
+      "official_url": "https://zeta-ai.io/ko",
+      "aliases": [
+        "https://zeta-ai.io"
+      ],
+      "http_status": 200,
+      "page_title": "제타",
+      "operator": "주식회사 스캐터랩 (Scatter Lab, Inc.) — 대표이사 김종윤",
+      "operator_evidence": [
+        "https://zeta-ai.io/ko/policy/terms: 주식회사 스캐터랩, 서울특별시 성동구 왕십리로 125, 901,2호(성수동1가, KD타워), 대표이사 김종윤, 사업자등록번호 215-87-57315, contact@zeta-ai.io"
+      ],
+      "concept": "AI 스토리 채팅 플랫폼(구 Nutty 메신저). 플롯(콘텐츠) 기반 스토리 체험, 캐릭터·세계관 제작, 추천 답변, 스냅샷, 설정집. \"대한민국 1등 원조 AI 채팅 맛집 제타. 다른 덴 유료, 이 집은 무료\"라는 공식 소개 문구.",
+      "features": [
+        "플롯 기반 스토리 채팅",
+        "캐릭터·플롯 제작",
+        "추천 답변",
+        "스냅샷·설정집",
+        "zeta/koji/luca 모델",
+        "파트너 프로그램"
+      ],
+      "platforms": {
+        "web": true,
+        "ios": true,
+        "android": true,
+        "apps": [
+          "iOS: App Store id1619030760",
+          "Android: Google Play com.scatterlab.messenger (500만+ 다운로드)"
+        ]
+      },
+      "languages": [
+        "ko",
+        "ja",
+        "en"
+      ],
+      "languages_note": "공식 hreflang: ko, ja, en (지역 변형 포함) + x-default.",
+      "pricing": {
+        "model": "무료 기본 모델(광고 시청) + 재화(피스) + 구독(제타패스)",
+        "currency": "피스(Pieces)",
+        "summary": "기본 zeta 모델 대화는 무료(광고 시청, 웹은 일일 한도). 유료 모델 koji 5피스/턴, luca 10피스/턴, 스냅샷·엔딩·캐릭터 일기 등에 피스 소모. 제타패스는 월 구독으로 매달 보너스 200피스를 지급.",
+        "public_price_points": [
+          {
+            "item": "제타패스 월 구독",
+            "price": "웹 10,900원 / 앱 14,900원 (제3자 공식 FAQ 정리, 2026-11)",
+            "source": "https://heartyeodam.com/answers/zeta-pricing",
+            "official": false
+          },
+          {
+            "item": "피스",
+            "price": "200피스 2,000원(웹)부터",
+            "source": "heartyeodam.com",
+            "official": false
+          }
+        ],
+        "source_urls": [
+          "https://zeta-ai.io/ko/policy/terms",
+          "https://zeta-ai.io/en/Announcements/9343"
+        ]
+      },
+      "notes": "공식 공지(2026-02-25)로 zeta pass 출시: 월 구독, 매월 200 Pieces 보너스. 약관에 재화 \"피스\" 명시. 웹·앱 가격 차이는 공식 FAQ가 앱 마켓 수수료 때문이라고 안내(제3자 인용).",
+      "sources": [
+        "https://zeta-ai.io/ko",
+        "https://zeta-ai.io/ko/policy/terms",
+        "https://zeta-ai.io/manifest.json",
+        "https://zeta-ai.io/en/Announcements/9343"
+      ],
+      "logo": {
+        "status": "ok",
+        "primary": {
+          "file": "assets/logos/zeta.png",
+          "source_url": "https://image.zeta-ai.io/favicon/symbol.png?w=512",
+          "kind": "icon",
+          "format": "png",
+          "width": 512,
+          "height": 512,
+          "bytes": 11543,
+          "sha256_16": "7c2294425aee9b32",
+          "valid": true
+        },
+        "additional": [
+          {
+            "file": "assets/logos/zeta-favicon.ico",
+            "source_url": "https://zeta-ai.io/favicon.ico",
+            "kind": "favicon",
+            "format": "ico",
+            "width": 48,
+            "height": 48,
+            "bytes": 15086,
+            "sha256_16": "4b9b60945ce3200e",
+            "valid": true
+          }
+        ],
+        "note": "공식 사이트 HTML의 link rel=icon / manifest icons / 공식 로고 img에서 직접 내려받음. 모두 공식 도메인에서 HTTP 200으로 수신, 이미지 파일 검증 완료."
+      },
+      "checked_at": "2026-12-17 (KST)",
+      "website_live": {
+        "url": "https://zeta-ai.io/ko",
+        "http_status": 200,
+        "checked_at": "2026-12-17 (KST)"
+      }
+    }
+  ]
+}
